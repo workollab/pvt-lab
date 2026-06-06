@@ -1,0 +1,57 @@
+[
+  {
+    "fluid": "C1_nC5_pr",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.7,
+      "n-pentane": 0.3
+    },
+    "T_K": 250,
+    "bubble_bara": 242.62847059437829,
+    "dew_bara": 0.2605590176014916
+  },
+  {
+    "fluid": "C1_nC5_pr",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.7,
+      "n-pentane": 0.3
+    },
+    "T_K": 280,
+    "bubble_bara": 9.829858895279113,
+    "dew_bara": 1.1339740009615429
+  },
+  {
+    "fluid": "C1_nC5_pr",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.7,
+      "n-pentane": 0.3
+    },
+    "T_K": 310,
+    "bubble_bara": 9.8719786404788,
+    "dew_bara": 3.662571310167991
+  },
+  {
+    "fluid": "C1_nC5_pr",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.7,
+      "n-pentane": 0.3
+    },
+    "T_K": 340,
+    "bubble_bara": 9.904848349049244,
+    "dew_bara": 9.786499313112264
+  },
+  {
+    "fluid": "C1_nC5_pr",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.7,
+      "n-pentane": 0.3
+    },
+    "T_K": 380,
+    "bubble_bara": 9.940169519261215,
+    "dew_bara": 32.18875016048701
+  }
+]

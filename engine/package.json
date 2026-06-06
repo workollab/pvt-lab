@@ -1,0 +1,23 @@
+{
+  "name": "@workollab/pvt-engine",
+  "version": "0.1.0",
+  "description": "Browser-native PVT — cubic-EOS (SRK/PR) two-phase flash, phase envelope & EUR-grade fluid properties. Rebuilt from scratch, validated against Equinor's NeqSim.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }
+  },
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

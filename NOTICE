@@ -1,0 +1,21 @@
+PVT Lab
+Copyright (c) 2026 Workollab
+
+This software is an independent, from-scratch reimplementation. Its cubic-equation-of-state
+PVT core was rebuilt by reading, and validated against, Equinor's NeqSim:
+
+    NeqSim — https://github.com/equinor/neqsim
+    Copyright Equinor ASA and the NeqSim contributors
+    Licensed under the Apache License, Version 2.0
+
+The bundled component database (critical properties, acentric factors, molecular weights,
+critical volumes), the binary interaction parameters, the Peneloux volume-translation
+constants, and the equation-of-state conventions are a curated subset derived from NeqSim's
+open component database. The test "golden" values were generated with NeqSim and are used to
+verify parity.
+
+NeqSim is not bundled, imported, or distributed with this software; it was used only as a
+local reference and validation oracle during development.
+
+A copy of the Apache License, Version 2.0, may be obtained at:
+    https://www.apache.org/licenses/LICENSE-2.0

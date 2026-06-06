@@ -1,0 +1,14 @@
+{
+  "name": "pvt-lab",
+  "private": true,
+  "version": "0.1.0",
+  "description": "PVT Lab — browser-native cubic-EOS PVT (flash, phase envelope). Rebuilt from scratch, validated against Equinor's NeqSim.",
+  "workspaces": ["engine", "app"],
+  "scripts": {
+    "build:engine": "npm run build -w @workollab/pvt-engine",
+    "test:engine": "npm run test -w @workollab/pvt-engine",
+    "dev": "npm run dev -w app",
+    "build": "npm run build:engine && npm run build -w app"
+  },
+  "license": "MIT"
+}

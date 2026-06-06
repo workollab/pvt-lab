@@ -1,0 +1,586 @@
+[
+  {
+    "fluid": "lean_gas",
+    "eos": "srk",
+    "comps": {
+      "nitrogen": 0.02,
+      "CO2": 0.01,
+      "methane": 0.9,
+      "ethane": 0.05,
+      "propane": 0.02
+    },
+    "compOrder": [
+      "nitrogen",
+      "CO2",
+      "methane",
+      "ethane",
+      "propane"
+    ],
+    "T": 300.0,
+    "P_bar": 50.0,
+    "nPhases": 1,
+    "phases": [
+      {
+        "type": "GAS",
+        "beta": 1.0,
+        "Z": 0.9072590239,
+        "density": 39.46086675,
+        "MW_gmol": 17.82451,
+        "viscosity_cP": 0.0120741376,
+        "x": [
+          0.02,
+          0.01,
+          0.9,
+          0.05,
+          0.02
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "lean_gas",
+    "eos": "srk",
+    "comps": {
+      "nitrogen": 0.02,
+      "CO2": 0.01,
+      "methane": 0.9,
+      "ethane": 0.05,
+      "propane": 0.02
+    },
+    "compOrder": [
+      "nitrogen",
+      "CO2",
+      "methane",
+      "ethane",
+      "propane"
+    ],
+    "T": 250.0,
+    "P_bar": 80.0,
+    "nPhases": 1,
+    "phases": [
+      {
+        "type": "GAS",
+        "beta": 1.0,
+        "Z": 0.6928062125,
+        "density": 99.51800297,
+        "MW_gmol": 17.82451,
+        "viscosity_cP": 0.0130697901,
+        "x": [
+          0.02,
+          0.01,
+          0.9,
+          0.05,
+          0.02
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "lean_gas",
+    "eos": "srk",
+    "comps": {
+      "nitrogen": 0.02,
+      "CO2": 0.01,
+      "methane": 0.9,
+      "ethane": 0.05,
+      "propane": 0.02
+    },
+    "compOrder": [
+      "nitrogen",
+      "CO2",
+      "methane",
+      "ethane",
+      "propane"
+    ],
+    "T": 350.0,
+    "P_bar": 150.0,
+    "nPhases": 1,
+    "phases": [
+      {
+        "type": "GAS",
+        "beta": 1.0,
+        "Z": 0.918480787,
+        "density": 100.54000839,
+        "MW_gmol": 17.82451,
+        "viscosity_cP": 0.0162852791,
+        "x": [
+          0.02,
+          0.01,
+          0.9,
+          0.05,
+          0.02
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "gas_condensate",
+    "eos": "pr",
+    "comps": {
+      "nitrogen": 0.03,
+      "CO2": 0.02,
+      "methane": 0.75,
+      "ethane": 0.07,
+      "propane": 0.04,
+      "n-butane": 0.02,
+      "n-pentane": 0.02,
+      "n-heptane": 0.02,
+      "nC10": 0.03
+    },
+    "compOrder": [
+      "nitrogen",
+      "CO2",
+      "methane",
+      "ethane",
+      "propane",
+      "n-butane",
+      "n-pentane",
+      "n-heptane",
+      "nC10"
+    ],
+    "T": 300.0,
+    "P_bar": 60.0,
+    "nPhases": 2,
+    "phases": [
+      {
+        "type": "GAS",
+        "beta": 0.8699393721,
+        "Z": 0.8379651007,
+        "density": 55.95165145,
+        "MW_gmol": 19.77831708,
+        "viscosity_cP": 0.0125008447,
+        "x": [
+          0.0339470668,
+          0.0211458166,
+          0.8271304348,
+          0.0685980469,
+          0.0315323538,
+          0.0104479656,
+          0.0057570593,
+          0.0012802658,
+          0.0001609905
+        ]
+      },
+      {
+        "type": "OIL",
+        "beta": 0.1300606279,
+        "Z": 0.2832262338,
+        "density": 606.89637072,
+        "MW_gmol": 71.45750721,
+        "viscosity_cP": 0.1609874247,
+        "x": [
+          0.0035991681,
+          0.0123359516,
+          0.2340959707,
+          0.0793772743,
+          0.0966377307,
+          0.0838909019,
+          0.1152670695,
+          0.1452110964,
+          0.2295848368
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "gas_condensate",
+    "eos": "pr",
+    "comps": {
+      "nitrogen": 0.03,
+      "CO2": 0.02,
+      "methane": 0.75,
+      "ethane": 0.07,
+      "propane": 0.04,
+      "n-butane": 0.02,
+      "n-pentane": 0.02,
+      "n-heptane": 0.02,
+      "nC10": 0.03
+    },
+    "compOrder": [
+      "nitrogen",
+      "CO2",
+      "methane",
+      "ethane",
+      "propane",
+      "n-butane",
+      "n-pentane",
+      "n-heptane",
+      "nC10"
+    ],
+    "T": 260.0,
+    "P_bar": 90.0,
+    "nPhases": 2,
+    "phases": [
+      {
+        "type": "GAS",
+        "beta": 0.7443564038,
+        "Z": 0.6594290547,
+        "density": 115.32729184,
+        "MW_gmol": 18.85606812,
+        "viscosity_cP": 0.0142881194,
+        "x": [
+          0.0376809624,
+          0.0195927378,
+          0.8567664632,
+          0.0565680273,
+          0.020515524,
+          0.0054731082,
+          0.0026970108,
+          0.0006117296,
+          9.44366e-05
+        ]
+      },
+      {
+        "type": "OIL",
+        "beta": 0.2556435962,
+        "Z": 0.3545743072,
+        "density": 555.67100433,
+        "MW_gmol": 48.75580741,
+        "viscosity_cP": 0.1131856872,
+        "x": [
+          0.0076353734,
+          0.0211858237,
+          0.4391285298,
+          0.1091098196,
+          0.0967328683,
+          0.0622978908,
+          0.0703810421,
+          0.0764527467,
+          0.1170759056
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "gas_condensate",
+    "eos": "pr",
+    "comps": {
+      "nitrogen": 0.03,
+      "CO2": 0.02,
+      "methane": 0.75,
+      "ethane": 0.07,
+      "propane": 0.04,
+      "n-butane": 0.02,
+      "n-pentane": 0.02,
+      "n-heptane": 0.02,
+      "nC10": 0.03
+    },
+    "compOrder": [
+      "nitrogen",
+      "CO2",
+      "methane",
+      "ethane",
+      "propane",
+      "n-butane",
+      "n-pentane",
+      "n-heptane",
+      "nC10"
+    ],
+    "T": 400.0,
+    "P_bar": 200.0,
+    "nPhases": 1,
+    "phases": [
+      {
+        "type": "GAS",
+        "beta": 1.0,
+        "Z": 0.8502259473,
+        "density": 181.69887335,
+        "MW_gmol": 26.499745,
+        "viscosity_cP": 0.021498052,
+        "x": [
+          0.03,
+          0.02,
+          0.75,
+          0.07,
+          0.04,
+          0.02,
+          0.02,
+          0.02,
+          0.03
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "black_oil",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.4,
+      "ethane": 0.08,
+      "propane": 0.06,
+      "n-butane": 0.05,
+      "n-pentane": 0.05,
+      "n-hexane": 0.06,
+      "n-heptane": 0.1,
+      "nC10": 0.2
+    },
+    "compOrder": [
+      "methane",
+      "ethane",
+      "propane",
+      "n-butane",
+      "n-pentane",
+      "n-hexane",
+      "n-heptane",
+      "nC10"
+    ],
+    "T": 330.0,
+    "P_bar": 80.0,
+    "nPhases": 2,
+    "phases": [
+      {
+        "type": "GAS",
+        "beta": 0.2115362568,
+        "Z": 0.8396297624,
+        "density": 66.9959421,
+        "MW_gmol": 19.64143935,
+        "viscosity_cP": 0.0133548454,
+        "x": [
+          0.860425264,
+          0.0804050965,
+          0.0314674705,
+          0.012979323,
+          0.0064816932,
+          0.0039027431,
+          0.0034086059,
+          0.0009298039
+        ]
+      },
+      {
+        "type": "OIL",
+        "beta": 0.7884637432,
+        "Z": 0.366711962,
+        "density": 582.14475394,
+        "MW_gmol": 72.89556932,
+        "viscosity_cP": 0.1282875786,
+        "x": [
+          0.2764729035,
+          0.079891317,
+          0.0676549677,
+          0.0599322455,
+          0.061675489,
+          0.0750502846,
+          0.1259144217,
+          0.253408371
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "black_oil",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.4,
+      "ethane": 0.08,
+      "propane": 0.06,
+      "n-butane": 0.05,
+      "n-pentane": 0.05,
+      "n-hexane": 0.06,
+      "n-heptane": 0.1,
+      "nC10": 0.2
+    },
+    "compOrder": [
+      "methane",
+      "ethane",
+      "propane",
+      "n-butane",
+      "n-pentane",
+      "n-hexane",
+      "n-heptane",
+      "nC10"
+    ],
+    "T": 300.0,
+    "P_bar": 150.0,
+    "nPhases": 1,
+    "phases": [
+      {
+        "type": "OIL",
+        "beta": 1.0,
+        "Z": 0.6348654265,
+        "density": 580.12522952,
+        "MW_gmol": 61.63039,
+        "viscosity_cP": 0.134789427,
+        "x": [
+          0.4,
+          0.08,
+          0.06,
+          0.05,
+          0.05,
+          0.06,
+          0.1,
+          0.2
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "black_oil",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.4,
+      "ethane": 0.08,
+      "propane": 0.06,
+      "n-butane": 0.05,
+      "n-pentane": 0.05,
+      "n-hexane": 0.06,
+      "n-heptane": 0.1,
+      "nC10": 0.2
+    },
+    "compOrder": [
+      "methane",
+      "ethane",
+      "propane",
+      "n-butane",
+      "n-pentane",
+      "n-hexane",
+      "n-heptane",
+      "nC10"
+    ],
+    "T": 370.0,
+    "P_bar": 250.0,
+    "nPhases": 1,
+    "phases": [
+      {
+        "type": "OIL",
+        "beta": 1.0,
+        "Z": 0.9306940849,
+        "density": 535.02907253,
+        "MW_gmol": 61.63039,
+        "viscosity_cP": 0.0903997592,
+        "x": [
+          0.4,
+          0.08,
+          0.06,
+          0.05,
+          0.05,
+          0.06,
+          0.1,
+          0.2
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "c1nc5",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.7,
+      "n-pentane": 0.3
+    },
+    "compOrder": [
+      "methane",
+      "n-pentane"
+    ],
+    "T": 280.0,
+    "P_bar": 30.0,
+    "nPhases": 2,
+    "phases": [
+      {
+        "type": "GAS",
+        "beta": 0.6545444148,
+        "Z": 0.9102967524,
+        "density": 24.13407321,
+        "MW_gmol": 17.17263506,
+        "viscosity_cP": 0.0108546757,
+        "x": [
+          0.9798664149,
+          0.0201335851
+        ]
+      },
+      {
+        "type": "OIL",
+        "beta": 0.3454555852,
+        "Z": 0.1285423262,
+        "density": 597.2367575,
+        "MW_gmol": 62.62700203,
+        "viscosity_cP": 0.1340870528,
+        "x": [
+          0.1697292312,
+          0.8302707688
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "c1nc5",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.7,
+      "n-pentane": 0.3
+    },
+    "compOrder": [
+      "methane",
+      "n-pentane"
+    ],
+    "T": 320.0,
+    "P_bar": 60.0,
+    "nPhases": 2,
+    "phases": [
+      {
+        "type": "GAS",
+        "beta": 0.6436924511,
+        "Z": 0.8662066416,
+        "density": 49.59895787,
+        "MW_gmol": 19.30656462,
+        "viscosity_cP": 0.0124529801,
+        "x": [
+          0.9418332005,
+          0.0581667995
+        ]
+      },
+      {
+        "type": "OIL",
+        "beta": 0.3563075489,
+        "Z": 0.2316304528,
+        "density": 532.21272367,
+        "MW_gmol": 57.38752985,
+        "viscosity_cP": 0.0805754204,
+        "x": [
+          0.263112805,
+          0.736887195
+        ]
+      }
+    ]
+  },
+  {
+    "fluid": "c1nc5",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.7,
+      "n-pentane": 0.3
+    },
+    "compOrder": [
+      "methane",
+      "n-pentane"
+    ],
+    "T": 300.0,
+    "P_bar": 100.0,
+    "nPhases": 2,
+    "phases": [
+      {
+        "type": "GAS",
+        "beta": 0.4928603553,
+        "Z": 0.7764282091,
+        "density": 92.65076245,
+        "MW_gmol": 18.42014807,
+        "viscosity_cP": 0.0140008964,
+        "x": [
+          0.9576318807,
+          0.0423681193
+        ]
+      },
+      {
+        "type": "OIL",
+        "beta": 0.5071396447,
+        "Z": 0.356243431,
+        "density": 499.27763836,
+        "MW_gmol": 46.92305073,
+        "viscosity_cP": 0.0684646203,
+        "x": [
+          0.4496221375,
+          0.5503778625
+        ]
+      }
+    ]
+  }
+]

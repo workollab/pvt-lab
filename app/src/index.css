@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  /* deep ink with a faint top-right brand glow */
+  background:
+    radial-gradient(1100px 520px at 78% -10%, rgba(108, 182, 255, 0.06), transparent 60%),
+    radial-gradient(900px 500px at 0% 0%, rgba(167, 139, 250, 0.04), transparent 55%),
+    #070910;
+  background-attachment: fixed;
+  color: #eef1f6;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* tabular figures everywhere we use the mono face */
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-line;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0)), #0d1018;
+    box-shadow:
+      0 1px 0 0 rgba(255, 255, 255, 0.04) inset,
+      0 16px 40px -24px rgba(0, 0, 0, 0.85);
+  }
+  .kpi {
+    @apply rounded-xl border border-line2;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0)), #11151e;
+  }
+  .stat-label {
+    @apply text-[10px] font-semibold uppercase tracking-[0.1em] text-dim;
+  }
+  /* a compact bordered metric tile used inside panels */
+  .tile {
+    @apply rounded-xl border border-line2 bg-ink-800/50 p-3.5;
+  }
+  .btn {
+    @apply rounded-lg border border-line2 bg-ink-700 px-3 py-1.5 text-sm text-muted transition-colors hover:text-fg;
+  }
+  .btn-accent {
+    @apply rounded-lg border border-accent/40 bg-accent/15 px-3 py-1.5 text-sm text-accent transition-colors hover:bg-accent/25;
+  }
+  /* segmented control */
+  .seg {
+    @apply inline-flex rounded-lg border border-line2 bg-ink-800 p-0.5 text-[11px] font-medium;
+  }
+  .seg > button {
+    @apply rounded-md px-3 py-1 text-muted transition-colors;
+  }
+  .seg > button[data-active='true'] {
+    @apply bg-accent/15 text-accent;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #28303f;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #34405380;
+}

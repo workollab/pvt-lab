@@ -1,0 +1,97 @@
+[
+  {
+    "fluid": "gas_condensate",
+    "eos": "pr",
+    "comps": {
+      "nitrogen": 0.03,
+      "CO2": 0.02,
+      "methane": 0.75,
+      "ethane": 0.07,
+      "propane": 0.04,
+      "n-butane": 0.02,
+      "n-pentane": 0.02,
+      "n-heptane": 0.02,
+      "nC10": 0.03
+    },
+    "T": 360.0,
+    "P_bar": 200.0,
+    "nPhases": 2,
+    "Bg": 0.0054589124,
+    "Bo": 2.42760449,
+    "Rs": 392.680725
+  },
+  {
+    "fluid": "gas_condensate",
+    "eos": "pr",
+    "comps": {
+      "nitrogen": 0.03,
+      "CO2": 0.02,
+      "methane": 0.75,
+      "ethane": 0.07,
+      "propane": 0.04,
+      "n-butane": 0.02,
+      "n-pentane": 0.02,
+      "n-heptane": 0.02,
+      "nC10": 0.03
+    },
+    "T": 340.0,
+    "P_bar": 150.0,
+    "nPhases": 2,
+    "Bg": 0.0065779324,
+    "Bo": 1.96958895,
+    "Rs": 278.579296
+  },
+  {
+    "fluid": "black_oil",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.4,
+      "ethane": 0.08,
+      "propane": 0.06,
+      "n-butane": 0.05,
+      "n-pentane": 0.05,
+      "n-hexane": 0.06,
+      "n-heptane": 0.1,
+      "nC10": 0.2
+    },
+    "T": 330.0,
+    "P_bar": 80.0,
+    "nPhases": 2,
+    "Bg": 0.0124435685,
+    "Bo": 1.47920364,
+    "Rs": 132.116469
+  },
+  {
+    "fluid": "black_oil",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.4,
+      "ethane": 0.08,
+      "propane": 0.06,
+      "n-butane": 0.05,
+      "n-pentane": 0.05,
+      "n-hexane": 0.06,
+      "n-heptane": 0.1,
+      "nC10": 0.2
+    },
+    "T": 350.0,
+    "P_bar": 200.0,
+    "nPhases": 1,
+    "Bo": 1.7512401,
+    "Rs": 218.500788
+  },
+  {
+    "fluid": "c1nc5",
+    "eos": "pr",
+    "comps": {
+      "methane": 0.7,
+      "n-pentane": 0.3
+    },
+    "T": 300.0,
+    "P_bar": 100.0,
+    "nPhases": 2,
+    "Bg": 0.0084338874,
+    "Bo": 5.16360803,
+    "Rs": 1077.511661
+  }
+]

@@ -1,0 +1,22 @@
+# dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# python / OS
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# vendored reference material read during the rebuild (Apache-2.0 source / raw NeqSim DB);
+# fetched locally, not redistributed — see NOTICE for attribution
+reference/neqsim-src/
+reference/data/
+
+# internal working journal (planning / process notes) — kept out of the public repo
+docs/BUILD_LOG.md
+
+# marketing / social content is never committed
+marketing/
+*.linkedin.md
